@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  var WHATSAPP_NUMBER = "212700110110"; // wa.me target (no "+")
+  var WHATSAPP_NUMBER = "212655529044"; // wa.me target (no "+")
 
   document.addEventListener("DOMContentLoaded", function () {
     initNavbar();

@@ -431,7 +431,8 @@
     "address": "Angle boulevard Sidi Mohamed Ben Abdellah et Bd Sour Jdid, Casablanca 20020, Maroc",
     "phone_title": "Téléphone",
     "directions": "Itinéraire",
-    "map_title": "Plan d'accès au restaurant Le Gatsby"
+    "map_title": "Plan d'accès au restaurant Le Gatsby",
+    "email_title": "Email"
   },
   "footer": {
     "tagline": "Café-Restaurant — Casablanca",

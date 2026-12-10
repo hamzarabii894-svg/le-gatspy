@@ -68,7 +68,7 @@ muted, H.264. The site already lazy-loads it and skips it on slow connections.
   find the sentence in the JSON and edit it.
 
 Phone / WhatsApp number: change `WHATSAPP_NUMBER` in `js/main.js` (reservation
-chat) and search `+212700110110` in `index.html` (tel links + structured data).
+chat) and search `+212655529044` in `index.html` (tel links + structured data).
 
 ## 4. Run locally
 

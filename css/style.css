@@ -504,6 +504,7 @@ h3 { font-size: 1.25rem; color: var(--gold); }
 .contact__block h3 { margin-bottom: 0.4rem; }
 .contact__block p { color: var(--cream-dim); }
 .contact__tel { color: var(--cream); font-size: 1.05rem; letter-spacing: 0.05em; }
+.contact__email { overflow-wrap: anywhere; letter-spacing: 0.02em; }
 .contact__tel:hover { color: var(--gold); }
 
 .contact__map iframe { width: 100%; height: 420px; display: block; filter: grayscale(0.3) contrast(1.05); }
